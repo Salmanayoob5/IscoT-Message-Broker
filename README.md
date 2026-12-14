@@ -125,6 +125,6 @@ O projeto explora o modelo cliente-servidor, o padrão produtor-consumidor, a ex
 
 ## Autor
 
-**Mohamad** — Iscte, 2026/2027.
+**Salman Ayoob** — Iscte, 2026/2027.
 
 Projeto académico. Inclui componentes gráficos e classes de apoio disponibilizados no âmbito da unidade curricular.
